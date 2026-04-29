@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Домашний сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form>
+    <h2>Читательский дневник</h2>
+
+    <div>
+        <label>
+            <input type="text" name="bookName" placeholder="Название книги">
+        </label>
+    </div>
+
+    <div>
+        <label for="tags">Литература:</label>
+        <select id="tags" name="tags">
+            <option>Зарубежная литература</option>
+            <option>Русская литература</option>
+        </select>
+    </div>
+
+    <div>
+        Укажите жанр:<br>
+        <label>
+            <input type="checkbox" name="genre" value="detective">
+            Детектив
+        </label><br>
+        <label>
+            <input type="checkbox" name="genre" value="roman">
+            Роман
+        </label><br>
+        <label>
+            <input type="checkbox" name="genre" value="fantasy">
+            Фантастика
+        </label><br>
+        <label>
+            <input type="checkbox" name="genre" value="poetry">
+            Поэзия
+        </label>
+    </div>
+
+    <div>
+        Отзыв о книге:<br>
+        <label>
+            <textarea rows="10" cols="45" name="review"></textarea>
+        </label>
+    </div>
+
+    <div>
+        <label for="film">Экранизация:</label>
+        <select id="film" name="film" multiple>
+            <option>Фильм</option>
+            <option>Мультфильм</option>
+            <option>Сериал</option>
+        </select>
+    </div>
+
+    <div>
+        Оценка книги:<br>
+        <label>
+            <input type="radio" name="rating" value="excellent">
+            Отлично
+        </label><br>
+        <label>
+            <input type="radio" name="rating" value="good">
+            Хорошо
+        </label><br>
+        <label>
+            <input type="radio" name="rating" value="average">
+            Средне
+        </label><br>
+        <label>
+            <input type="radio" name="rating" value="bad">
+            Плохо
+        </label><br>
+        <label>
+            <input type="radio" name="rating" value="terrible">
+            Очень плохо
+        </label>
+    </div>
+
+    <div>
+        <button type="submit">Сохранить</button>
+    </div>
+</form>
+
+<p><a href="other.html">Перейти к читательскому дневнику</a></p>
+
+</body>
+</html>

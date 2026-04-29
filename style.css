@@ -1,0 +1,22 @@
+table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+img {
+    width: 250px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+div {
+    margin-bottom: 10px;
+}
+input[type="checkbox"], input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
